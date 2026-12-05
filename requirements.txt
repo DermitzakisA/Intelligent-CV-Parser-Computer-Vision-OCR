@@ -1,0 +1,13 @@
+**REQUIREMENTS TO RUN**
+
+opencv-python
+pytesseract
+matplotlib
+
+pip install -r requirements.txt
+
+**INSTALL TESSERACT(VIA POWERSHELL)
+
+winget install --id UB-Mannheim.TesseractOCR -e
+**CHECK INSTALLATION**(VIA POWERSHELL)
+tesseract --version
